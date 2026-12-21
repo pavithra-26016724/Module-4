@@ -25,14 +25,3 @@ To write a Python program that sorts a dictionary's:
    - Use `sorted(dictionary.items(), key=lambda item: item[1])`
    - Convert the result to a dictionary using `dict()`
 5. **Display** the original and sorted dictionaries.
-6. **End the program.**
-
----
-
-## 🧪Program
-Add Code here
-
-## Sample Output
-
-## Result
-
